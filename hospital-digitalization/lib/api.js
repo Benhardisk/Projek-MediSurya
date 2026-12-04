@@ -1,0 +1,1 @@
+export function errorResponse(e){return Response.json({error:e.message||"Terjadi kesalahan"},{status:e.status||400});}

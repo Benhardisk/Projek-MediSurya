@@ -1,0 +1,2 @@
+import {query} from "@/lib/db";import {requireRole} from "@/lib/auth";import {errorResponse} from "@/lib/api";
+export async function GET(){try{await requireRole(['admin']);const {rows}=await query("SELECT p.*,u.full_name patient_name,m.name medicine_name FROM prescriptions p JOIN medical_records r ON r.id=p.medical_record_id JOIN users u ON u.id=r.patient_id JOIN medicines m ON m.id=p.medicine_id ORDER BY p.created_at DESC");return Response.json(rows)}catch(e){return errorResponse(e)}}

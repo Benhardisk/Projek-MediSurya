@@ -1,0 +1,1 @@
+export async function POST(){return Response.json({ok:true},{headers:{"Set-Cookie":"hospital_token=; HttpOnly; Path=/; SameSite=Lax; Max-Age=0"}})}

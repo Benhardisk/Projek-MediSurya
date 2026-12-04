@@ -1,0 +1,2 @@
+@import "tailwindcss";
+:root{color-scheme:light} body{margin:0;background:#f3f7fb;color:#152238;font-family:Arial,Helvetica,sans-serif} input,select,textarea{border:1px solid #cbd5e1;border-radius:9px;padding:10px;width:100%;background:white;color:#152238} button{cursor:pointer} .panel{background:white;border:1px solid #e4ebf2;border-radius:16px;padding:20px;box-shadow:0 4px 18px #1231  }

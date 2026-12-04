@@ -1,0 +1,1 @@
+import "./globals.css"; export const metadata={title:"MediSurya | Digitalisasi Rumah Sakit",description:"Sistem layanan rumah sakit digital"}; export default function RootLayout({children}){return <html lang="id"><body>{children}</body></html>}
